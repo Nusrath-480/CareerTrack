@@ -1,6 +1,27 @@
 # CareerTrack — Your Career Companion
 
 CareerTrack is a full-stack job application tracking platform built using the MERN stack. It helps students, fresh graduates, and job seekers organize their job applications, monitor recruitment stages, and analyze their career progress through a centralized dashboard.
+## Live Demo
+
+CareerTrack is deployed and accessible online.
+
+- **Live Application:** https://career-track-rho.vercel.app
+- **Backend API:** https://careertrack-api-3gjm.onrender.com
+- **API Health Check:** https://careertrack-api-3gjm.onrender.com/api/health
+- **GitHub Repository:** https://github.com/Nusrath-480/CareerTrack
+
+### Deployment
+
+| Component | Hosting Platform |
+|---|---|
+| Frontend | Vercel |
+| Backend | Render |
+| Database | MongoDB Atlas |
+| Source Code | GitHub |
+
+**Note:** The backend uses Render's free tier.
+The first request after inactivity may take 50 seconds
+or longer due to cold starts.
 
 ## 1. Problem Statement
 
